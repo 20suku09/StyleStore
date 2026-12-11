@@ -1,0 +1,442 @@
+
+@charset "UTF-8";
+
+/* ========================================
+   1. GLOBAL RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #684DE3;
+    --primary-dark: #5138C5;
+    --lavender-color: #A99AF4;
+    --light-lavender: #F0EDFF;
+    --background-color: #F8F7FC;
+    --white-color: #FFFFFF;
+    --text-color: #28233D;
+    --secondary-text: #77738A;
+    --border-color: #E8E5F0;
+    --shadow: 0 4px 18px rgba(40, 35, 61, 0.07);
+    --border-radius: 12px;
+}
+
+/* ========================================
+   2. BODY AND COMMON ELEMENTS
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ========================================
+   3. COMMON CONTAINER
+======================================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   4. COMMON BUTTON
+======================================== */
+
+.btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* ========================================
+   5. NAVBAR
+======================================== */
+
+.main-navbar {
+    width: 100%;
+    background-color: var(--white-color);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    width: 90%;
+    max-width: 1300px;
+    min-height: 78px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Brand Logo */
+
+.brand-logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--text-color);
+    white-space: nowrap;
+}
+
+.brand-logo span {
+    color: var(--primary-color);
+}
+
+/* Search Bar */
+
+.navbar-search {
+    display: flex;
+    align-items: center;
+    width: 38%;
+    max-width: 420px;
+    height: 42px;
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.navbar-search input {
+    width: 100%;
+    height: 100%;
+    padding: 0 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-color);
+}
+
+.navbar-search button {
+    height: 100%;
+    padding: 0 17px;
+    border: none;
+    background-color: transparent;
+    color: var(--primary-color);
+    font-size: 16px;
+}
+
+/* Navigation Links */
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar-links a {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Navbar Icons */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--light-lavender);
+    color: var(--primary-color);
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+
+.navbar-icon:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* ========================================
+   6. FOOTER
+======================================== */
+
+.main-footer {
+    margin-top: 70px;
+    background-color: #211D35;
+    color: #FFFFFF;
+}
+
+/* Footer Main Container */
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 0;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 40px;
+}
+
+/* Footer Sections */
+
+.footer-section h3 {
+    margin-bottom: 18px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.footer-section p {
+    color: #C3BED3;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Footer Logo */
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: var(--white-color);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.footer-logo span {
+    color: var(--lavender-color);
+}
+
+/* Footer Links */
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 11px;
+}
+
+.footer-section ul li a {
+    color: #C3BED3;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: var(--lavender-color);
+}
+
+/* Footer Email */
+
+.footer-email {
+    margin-top: 12px;
+    color: var(--lavender-color) !important;
+}
+
+/* Footer Copyright */
+
+.footer-bottom {
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #C3BED3;
+    font-size: 13px;
+}
+
+/* ========================================
+   7. RESPONSIVE NAVBAR AND FOOTER
+======================================== */
+
+@media (max-width: 900px) {
+
+    .navbar-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .navbar-search {
+        order: 3;
+        width: 100%;
+        max-width: none;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .navbar-container {
+        width: 92%;
+    }
+
+    .brand-logo {
+        font-size: 21px;
+    }
+
+    .navbar-links {
+        gap: 15px;
+    }
+
+    .navbar-links a {
+        font-size: 14px;
+    }
+
+    .navbar-actions {
+        gap: 10px;
+    }
+
+    .navbar-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 0;
+    }
+}
+
+/* ========================================
+   8. MY ACCOUNT DROPDOWN
+======================================== */
+
+.account-dropdown {
+    position: relative;
+}
+
+.account-toggle {
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    outline: none;
+    list-style: none;
+}
+
+.account-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.account-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 180px;
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    padding: 8px 0;
+    z-index: 2000;
+}
+
+.account-dropdown[open] .account-menu {
+    display: block;
+}
+
+.account-menu a {
+    display: block;
+    width: 100%;
+    padding: 11px 16px;
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.account-menu a:hover {
+    background-color: var(--light-lavender);
+    color: var(--primary-color);
+}
+/* Display dropdown options vertically */
+
+.account-menu {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.account-dropdown[open] .account-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.account-menu a {
+    display: block !important;
+    width: 100%;
+    white-space: nowrap;
+    padding: 12px 16px;
+    text-decoration: none;
+}

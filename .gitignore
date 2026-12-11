@@ -1,0 +1,22 @@
+
+# Maven build files
+target/
+
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Compiled Java files
+*.class
+
+# Private database credentials
+src/main/resources/db.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,488 @@
+@charset "UTF-8";
+
+/* ========================================
+   1. PRODUCTS PAGE
+======================================== */
+
+.products-page {
+    width: 100%;
+    min-height: 500px;
+}
+
+
+/* ========================================
+   2. PRODUCTS HEADER
+======================================== */
+
+.products-header {
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto 35px;
+    text-align: center;
+}
+
+.products-header h1 {
+    margin-bottom: 10px;
+    color: var(--text-color);
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.products-header p {
+    color: var(--secondary-text);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   3. MAIN PRODUCTS LAYOUT
+======================================== */
+
+.products-layout {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 70px;
+
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* ========================================
+   4. FILTER SIDEBAR
+======================================== */
+
+.filter-sidebar {
+    padding: 23px;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    box-shadow: var(--shadow);
+}
+
+.filter-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.filter-heading h2 {
+    color: var(--text-color);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.filter-heading h2 i {
+    margin-right: 7px;
+    color: var(--primary-color);
+}
+
+.filter-heading a {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.filter-heading a:hover {
+    color: var(--primary-dark);
+}
+
+
+/* ========================================
+   5. FILTER GROUPS
+======================================== */
+
+.filter-group {
+    margin-bottom: 24px;
+}
+
+.filter-group h3 {
+    margin-bottom: 11px;
+
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* Filter Inputs */
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+
+    color: var(--text-color);
+    font-size: 13px;
+
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    border-color: var(--primary-color);
+}
+
+.filter-group input::placeholder {
+    color: #A19DAF;
+}
+
+
+/* Price Inputs */
+
+.price-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+/* ========================================
+   6. APPLY FILTER BUTTON
+======================================== */
+
+.apply-filter-button {
+    width: 100%;
+    padding: 12px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.apply-filter-button:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* ========================================
+   7. PRODUCTS CONTENT
+======================================== */
+
+.products-content {
+    min-width: 0;
+}
+
+.products-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+    padding: 15px 18px;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+}
+
+.products-toolbar p {
+    color: var(--secondary-text);
+    font-size: 14px;
+}
+
+.products-toolbar strong {
+    color: var(--primary-color);
+}
+
+
+/* ========================================
+   8. PRODUCTS GRID
+======================================== */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+
+/* ========================================
+   9. PRODUCT CARD
+======================================== */
+
+.products-grid .product-card {
+    overflow: hidden;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    transition: all 0.3s ease;
+}
+
+.products-grid .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+
+/* Product Image */
+
+.products-grid .product-image {
+    width: 100%;
+    height: 230px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #F1EFF8;
+    overflow: hidden;
+}
+
+.products-grid .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Image Placeholder */
+
+.products-grid .product-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--secondary-text);
+    font-size: 13px;
+}
+
+.products-grid .product-image-placeholder i {
+    font-size: 32px;
+    color: var(--lavender-color);
+}
+
+
+/* Product Details */
+
+.products-grid .product-details {
+    padding: 16px;
+}
+
+.products-grid .product-brand {
+    margin-bottom: 5px;
+
+    color: var(--secondary-text);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.products-grid .product-name {
+    min-height: 42px;
+    margin-bottom: 8px;
+
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.products-grid .product-price {
+    color: var(--primary-color);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* View Details Button */
+
+.products-grid .product-view-button {
+    display: block;
+    width: 100%;
+    margin-top: 13px;
+    padding: 10px;
+
+    background-color: var(--light-lavender);
+    color: var(--primary-color);
+
+    border: none;
+    border-radius: 7px;
+
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.products-grid .product-view-button:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+/* ========================================
+   10. EMPTY PRODUCTS MESSAGE
+======================================== */
+
+.products-grid .empty-products {
+    grid-column: 1 / -1;
+    padding: 55px 20px;
+
+    background-color: var(--white-color);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--border-radius);
+
+    color: var(--secondary-text);
+    text-align: center;
+}
+
+.empty-products i {
+    margin-bottom: 12px;
+    color: var(--lavender-color);
+    font-size: 32px;
+}
+
+.empty-products h3 {
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.empty-products p {
+    font-size: 14px;
+}
+
+
+/* ========================================
+   11. PAGINATION
+======================================== */
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    margin-top: 35px;
+}
+
+.pagination-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 17px;
+
+    background-color: var(--white-color);
+    color: var(--primary-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.pagination-link:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-color: var(--primary-color);
+}
+
+.pagination-info {
+    color: var(--secondary-text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   12. RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1050px) {
+
+    .products-layout {
+        grid-template-columns: 230px 1fr;
+        gap: 20px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    .products-header h1 {
+        font-size: 28px;
+    }
+
+    .products-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-sidebar {
+        width: 100%;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .products-header {
+        margin-top: 30px;
+    }
+
+    .products-header h1 {
+        font-size: 24px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-grid .product-image {
+        height: 270px;
+    }
+
+    .pagination {
+        gap: 10px;
+    }
+
+    .pagination-link {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+}

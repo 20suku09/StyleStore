@@ -1,0 +1,152 @@
+
+.confirmation-container {
+    max-width: 750px;
+    margin: 55px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f8ee;
+    color: #239b56;
+    border-radius: 50%;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.confirmation-container h1 {
+    color: #30234a;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.success-message {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.order-card {
+    background: #fff;
+    border: 1px solid #eee8f5;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.order-card h2 {
+    color: #30234a;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    color: #666;
+}
+
+.detail-row strong {
+    color: #30234a;
+    text-align: right;
+}
+
+.status {
+    color: #239b56 !important;
+}
+
+.total-row {
+    border-bottom: none;
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+.total-row strong {
+    color: #7650a5;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.continue-btn,
+.orders-btn {
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.continue-btn {
+    background: #7650a5;
+    color: #fff;
+}
+
+.continue-btn:hover {
+    background: #603c8e;
+}
+
+.orders-btn {
+    background: #f0eafa;
+    color: #684394;
+}
+
+.orders-btn:hover {
+    background: #e4d8f3;
+}
+
+@media (max-width: 600px) {
+    .confirmation-container {
+        margin: 30px auto;
+        padding: 15px;
+    }
+
+    .confirmation-container h1 {
+        font-size: 24px;
+    }
+
+    .order-card {
+        padding: 18px;
+    }
+
+    .detail-row {
+        font-size: 14px;
+    }
+}
+
+.delivery-card {
+    margin-top: 25px;
+}
+
+.delivery-address {
+    color: #555;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.delivery-address strong {
+    display: block;
+    color: #30234a;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.delivery-address p {
+    margin: 2px 0;
+}
+
